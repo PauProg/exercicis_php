@@ -1,0 +1,26 @@
+{
+    "enric": {
+        "name": "Enric Marqués",
+        "hash": "$2y$12$dkHu0wPO.CG5wZLRaTpXoOY8UiSNovaGTf1WI6Q67A3wn6KDmEray",
+        "email": "enric@example.test",
+        "type": "ampeter-fan"
+    },
+    "borja": {
+        "name": "Borja",
+        "surnames": "Lozano Porcel",
+        "birthdate": "1900-03-20",
+        "phone": "674572863",
+        "email": "bolopo@jviladoms.cat",
+        "username": "borja",
+        "street": "Avinguda de Sentmenat, 83G",
+        "city": "Sabadell",
+        "postal-code": "08213",
+        "type": "ampeter-lover",
+        "how-found-us": "tiktok",
+        "accept-bulletin": "Sí",
+        "accept-conditions": "Sí",
+        "usercode": "LOZ-2665",
+        "registeredAt": "29/11/2026 22:48:07",
+        "hash": "$2y$12$9B0t/VCaamUnWmhF2tLwme2L.5tMf8Ux4c9.vrQBmkeAxzZUNMJua"
+    }
+}

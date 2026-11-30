@@ -1,0 +1,5 @@
+name,surnames,birthdate,phone,email,username,passwordHash,street,city,postal-code,type,how-found-us,accept-bulletin,accept-conditions,usercode,registeredAt
+Ampeter,By7,14/05/2000,600111222,ampeter@example.test,ampeter,$2y$12$nJNd63XHRBUehS7nO482uOd99fCUUvpdjF9KbETJQ0/u998eMhpKa,"Calle Mayor, 7",Sabadell,08201,ampeter-fan,youtube,Sí,Sí,BY7-1234,29/11/2026 10:00:00
+Pau,Medina,03/09/1999,600333444,pau@example.test,pau,$2y$12$tchnnQqayv8FrXN67Yv0rO6UqVbWYNDkzu2mpF72mCKldkF2wpv8W,"Calle del Sol, 12",Terrassa,08221,ampeter-fan,friend,No,Sí,MED-5678,29/11/2026 10:05:00
+Enric,Marqués,21/02/1998,600555666,enric@example.test,enric,$2y$12$dkHu0wPO.CG5wZLRaTpXoOY8UiSNovaGTf1WI6Q67A3wn6KDmEray,"Avenida del Vallès, 3",Sabadell,08202,ampeter-fan,instagram,Sí,Sí,MAR-9012,29/11/2026 10:10:00
+Borja,"Lozano Porcel",20/03/1900,674572863,bolopo@jviladoms.cat,borja,$2y$12$9B0t/VCaamUnWmhF2tLwme2L.5tMf8Ux4c9.vrQBmkeAxzZUNMJua,"Avinguda de Sentmenat, 83G",Sabadell,08213,ampeter-lover,tiktok,Sí,Sí,LOZ-2665,"29/11/2026 22:48:07"
