@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Andrés",
+        "surnames": "López Ruitorta",
+        "email": "ampeterby7@gmail.com",
+        "phone": "672537162",
+        "city": "Andorra"
+    },
+    {
+        "name": "Pau",
+        "surnames": "Medina Vázquez",
+        "email": "paumedvazquez@gmail.com",
+        "phone": "653853861",
+        "city": "Polinyà"
+    },
+    {
+        "name": "Enric",
+        "surnames": "Marquès No",
+        "email": "enmano@jviladoms.cat",
+        "phone": "626187776",
+        "city": "Sabadell"
+    }
+]
